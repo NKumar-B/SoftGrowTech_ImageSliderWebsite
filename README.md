@@ -13,7 +13,7 @@ This project emphasizes **modern UI/UX, smooth interactions, and performance-fir
 
 ## Live Preview
 
-**[View Live Demo](https://NKumar-B.github.io/SoftGrowTech_Event_booking_website/)**
+**[View Live Demo](https://nkumar-b.github.io/SoftGrowTech_ImageSliderWebsite/)**
 
 ---
 
