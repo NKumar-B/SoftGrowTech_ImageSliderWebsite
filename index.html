@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nithya Interiors | Premium Spatial Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="nav-container">
+            <a href="#" class="logo">Nithya Interiors</a>
+            <div class="nav-right">
+                <ul class="nav-links" id="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="theme-switch-btn" id="theme-toggle" aria-label="Toggle Theme">
+                    <svg class="sun-icon" viewBox="0 0 24 24"><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 18.36l1.42-1.42M18.36 4.22l1.42-1.42M12 7a5 5 0 100 10 5 5 0 000-10z"/></svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="slider-container" id="slider">
+            <div class="slider-wrapper" id="slider-wrapper">
+                
+                <div class="slide active">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" alt="Minimalist Architecture">
+                    <div class="slide-content">
+                        <span class="slide-tag">Architecture</span>
+                        <h2 class="slide-title">Creating Structural Elegance</h2>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1400&q=80" alt="Luxury Living Room">
+                    <div class="slide-content">
+                        <span class="slide-tag">Interiors</span>
+                        <h2 class="slide-title">Mindfully Created Spaces</h2>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1400&q=80" alt="Modern Minimalist Detail">
+                    <div class="slide-content">
+                        <span class="slide-tag">Design Philosophy</span>
+                        <h2 class="slide-title">Aesthetic Design Structures</h2>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1600607687969-a31aed36c6bc?auto=format&fit=crop&w=1400&q=80" alt="Refined Space Design">
+                    <div class="slide-content">
+                        <span class="slide-tag">Spatial Planning</span>
+                        <h2 class="slide-title">Form, Flow, and Perfect Placements</h2>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=80" alt="Warm Atmosphere">
+                    <div class="slide-content">
+                        <span class="slide-tag">Interior Lighting</span>
+                        <h2 class="slide-title">The Essence of Home</h2>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="nav-btn prev-btn" id="prev" aria-label="Previous Slide">&#10229;</button>
+            <button class="nav-btn next-btn" id="next" aria-label="Next Slide">&#10230;</button>
+
+            <div class="dots-container" id="dots"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="section-inner">
+            <span class="section-tag">About Us</span>
+            <h3 class="section-title">The Store</h3>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Nithya Interiors is a premier architectural and interior design collective. We believe in crafting cohesive, purposeful spaces that mirror the personality, warmth, and uniqueness of our clients.</p>
+                    <p>By marrying raw materials, balanced proportions, and curated lighting, we turn standard environments into highly atmospheric sanctuaries. At Nithya Interiors, simplicity is the ultimate sophistication.</p>
+                </div>
+                
+                <div class="about-img-box" id="about-carousel">
+                    <div class="about-img-track" id="about-track">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1000&q=80" alt="Detail 1">
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=80" alt="Detail 2">
+                        <img src="https://images.unsplash.com/photo-1615529182906-134213f5c1f9?auto=format&fit=crop&w=1000&q=80" alt="Detail 3">
+                        <img src="https://images.unsplash.com/photo-1616047001791-2a5b355ec63a?auto=format&fit=crop&w=1000&q=80" alt="Detail 4">
+                        <img src="https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?auto=format&fit=crop&w=1000&q=80" alt="Detail 5">
+                    </div>
+                    <div class="carousel-overlay-hint">Hover to explore</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="section-inner">
+            <span class="section-tag">Our Services</span>
+            <h3 class="section-title">Specialized Design Structures</h3>
+            
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <h4>Premium Marble Solutions</h4>
+                    <p>Rare stone craftsmanship and precise luxury flooring finishes.</p>
+                    <div class="service-slider" data-index="0">
+                        <div class="service-track">
+                            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80" alt="Marble 1">
+                            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80" alt="Marble 2">
+                            <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=800&q=80" alt="Marble 3">
+                            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80" alt="Marble 4">
+                            <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=80" alt="Marble 5">
+                            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80" alt="Marble 6">
+                        </div>
+                    </div>
+                    <div class="service-controls">
+                        <button class="srv-nav-btn srv-prev" aria-label="Previous">&#10229;</button>
+                        <button class="srv-nav-btn srv-next" aria-label="Next">&#10230;</button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <h4>Curated Custom Furniture</h4>
+                    <p>Sophisticated textures and architectural forms designed for comfort.</p>
+                    <div class="service-slider" data-index="0">
+                        <div class="service-track">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80" alt="Furniture 1">
+                            <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=800&q=80" alt="Furniture 2">
+                            <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80" alt="Furniture 3">
+                            <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?auto=format&fit=crop&w=800&q=80" alt="Furniture 4">
+                            <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=800&q=80" alt="Furniture 5">
+                            <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=800&q=80" alt="Furniture 6">
+                        </div>
+                    </div>
+                    <div class="service-controls">
+                        <button class="srv-nav-btn srv-prev" aria-label="Previous">&#10229;</button>
+                        <button class="srv-nav-btn srv-next" aria-label="Next">&#10230;</button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <h4>Design Execution & Tools</h4>
+                    <p>Advanced space drafting software and material management kits.</p>
+                    <div class="service-slider" data-index="0">
+                        <div class="service-track">
+                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Tools 1">
+                            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="Tools 2">
+                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Tools 3">
+                            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="Tools 4">
+                            <img src="https://images.unsplash.com/photo-1542621334-a254cf47733d?auto=format&fit=crop&w=800&q=80" alt="Tools 5">
+                            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="Tools 6">
+                        </div>
+                    </div>
+                    <div class="service-controls">
+                        <button class="srv-nav-btn srv-prev" aria-label="Previous">&#10229;</button>
+                        <button class="srv-nav-btn srv-next" aria-label="Next">&#10230;</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="section-inner">
+            <span class="section-tag">Let's Connect</span>
+            <h3 class="section-title">Contact us</h3>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h4>Store Location</h4>
+                        <p>Chittoor, Andhra Pradesh, India</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <p><a href="mailto:hello@nithyainteriors.com">nithinkumarbadduluri@gmail.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>Phone</h4>
+                        <p><a href="tel:+919876543210">+91 6281144047</a></p>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for reaching out!');">
+                    <div class="form-group">
+                        <input type="text" placeholder="Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell us about your project" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Nithya Interiors</div>
+            <div class="copyright">&copy; 2026 Nithya Interiors. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
