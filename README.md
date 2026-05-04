@@ -162,4 +162,4 @@ Hosted using **GitHub Pages**.
 
 **Nithin Kumar**  
 Fullstack Developer | UI/UX Enthusiast  
-🔗 GitHub: https://github.com/NKumar-B  
+GitHub: https://github.com/NKumar-B  
